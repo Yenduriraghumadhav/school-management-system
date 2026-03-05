@@ -1,0 +1,46 @@
+.parentnav{
+    border-radius: 20px;
+    box-shadow:  0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 98%;
+    height: 10%;
+    margin-top: 10px;
+    border: 1px double black;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-left: 20px;
+}
+
+.logoname{
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+}
+
+.imgnav{
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    margin-left: 25px;
+}
+
+#navbarNav{
+    margin-left: 30px;
+}
+
+#logoname{
+    font-weight: 100;
+}
+
+.logoutbtn{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   margin-right: 10px;
+}
+
+.btnlog{
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}

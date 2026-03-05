@@ -1,0 +1,61 @@
+.parentfooter footer {
+  background-color: #000; 
+  color: #fff;
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+
+#socialmedial {
+  border: 1px solid white;
+  padding: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50px;
+  width: 40px;
+  color: white;
+  transition: 0.3s;
+}
+
+#socialmedial:hover {
+  background-color: white;
+  color: black;
+}
+
+.fontawsome1 i {
+  color: goldenrod;
+  font-size: 18px;
+}
+
+.Quicklinks1 i {
+  color: goldenrod;
+}
+
+.fontawsome1 {
+  display: flex;
+  gap: 10px;
+  margin-left: 90px;
+  align-items: center;
+}
+
+.Quicklinks1 {
+  display: flex;
+  gap: 10px;
+  margin-left: 60px;
+  align-items: center;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: yellow;
+  text-decoration: underline;
+}
+
+footer .text-center {
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #fff;
+}

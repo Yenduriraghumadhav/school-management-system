@@ -1,0 +1,61 @@
+.fonderinto {
+    display: flex;
+    gap: 20px;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.schoolinfo {
+    display: flex;
+    gap: 50px;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 50px;
+    margin-left: 95px;
+}
+
+.schholimgs{
+    width: 350px;
+    height: 100%;
+}
+
+.facstucit{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 40px;
+    border:  1px solid black;
+    padding: 20px;
+    color: white;
+    background-color: darkblue;
+}
+
+.administaation{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-top: 50px;
+}
+
+.headAdministater{
+    text-align: center;
+    margin-top: 50px;
+}
+
+#imgadministation {
+  width: 300px;
+  height: 300px;
+  border-radius: 10px;
+  transition: all 0.4s ease; 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4); 
+
+}
+
+
+#imgadministation:hover {
+  transform: scale(1.1); 
+  cursor: pointer;
+  z-index: 2; 
+}
